@@ -4,9 +4,9 @@
 
 ## Linked issues
 
-<!-- Use one complete closing reference per fully resolved issue. Use Refs for partial work. -->
+<!-- Use one closing reference per fully resolved Linear issue, such as "Fixes ENG-12". Use "Refs ENG-12" for partial work. -->
 
-- Closes #
+- Fixes 
 
 ## Changes
 
