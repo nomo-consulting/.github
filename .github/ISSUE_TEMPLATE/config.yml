@@ -1,1 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: Create the issue in Linear
+    url: https://linear.app/nomo-labs
+    about: Nomo Labs tracks work in Linear. See docs/work-management-standard.md in nomo-consulting/.github.
